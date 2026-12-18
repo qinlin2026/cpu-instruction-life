@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>CPU Instruction · Terminal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrap">
+  <div class="top-bar">
+    <h1 class="big-title" style="font-size: 1.4rem;" id="pageTitle" data-page="terminal">伪终端</h1>
+    <div class="top-right">
+      <span class="tag" id="pageTag" data-page="terminal">preset shell</span>
+      <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+
+  <div class="terminal">
+    <div class="terminal-header">
+      <span id="termHeader">CPU 模拟终端</span>
+      <span id="termHint" class="terminal-hint">输入 help 查看命令</span>
+    </div>
+    <div class="terminal-input-line">
+      <span class="terminal-prompt">$</span>
+      <input type="text" id="terminalInput" class="terminal-input" placeholder="输入命令..." autocomplete="off">
+    </div>
+    <div class="terminal-output" id="terminalOutput"></div>
+  </div>
+
+  <div style="text-align: center; margin-top: 8px;">
+    <button id="goQuizBtn" class="big-btn" onclick="goToQuiz()" style="font-size: 1rem; padding: 12px 28px;">进入最终检测</button>
+  </div>
+
+  <div style="text-align: center; margin-top: 8px;">
+    <a id="backMatch" href="match.html" style="color: #6fbf8f; font-size: 0.85rem;">返回连线</a>
+  </div>
+</div>
+
+<script src="i18n.js"></script>
+<script src="terminal.js"></script>
+</body>
+</html>

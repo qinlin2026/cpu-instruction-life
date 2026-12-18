@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>CPU Instruction · Matching</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrap">
+  <div class="top-bar">
+    <h1 class="big-title" style="font-size: 1.4rem;" id="pageTitle" data-page="match">连线闯关</h1>
+    <div class="top-right">
+      <span class="tag" id="pageTag" data-page="match">红橙黄绿</span>
+      <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+
+  <div class="chat-area match-hint-area" id="chatArea">
+    <div class="message-row">
+      <div class="avatar">M</div>
+      <div class="bubble" id="matchHint">把左边的阶段和右边的功能连起来。点左再点右，红橙黄绿对应不同阶段～</div>
+    </div>
+  </div>
+
+  <div class="match-section">
+    <div class="match-title" id="matchSub">四色连线 · 阶段 ↔ 功能</div>
+    <div class="match-grid">
+      <div class="left-col" id="leftCol"></div>
+      <div class="right-col" id="rightCol"></div>
+    </div>
+    <div class="match-feedback" id="matchFeedback"></div>
+  </div>
+
+  <div style="text-align: center; margin-top: 8px;">
+    <a id="backChat" href="chat.html" style="color: #6fbf8f; font-size: 0.85rem;">返回问答</a>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="i18n.js"></script>
+<script src="match.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>CPU Instruction · Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrap">
+  <div class="top-bar">
+    <h1 class="big-title" style="font-size: 1.4rem;" id="pageTitle" data-page="quiz">最终检测</h1>
+    <div class="top-right">
+      <span class="tag" id="pageTag" data-page="quiz">答完有披萨</span>
+      <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+
+  <div class="quiz-section" id="quizSection">
+    <div class="quiz-question" id="quizQuestion"></div>
+    <div class="quiz-options" id="quizOptions"></div>
+    <div class="quiz-feedback" id="quizFeedback"></div>
+    <div style="text-align: center; margin-top: 10px;">
+      <button id="nextQuizBtn" class="continue-btn" style="display: none;">下一题</button>
+    </div>
+  </div>
+
+  <div id="rewardSection" style="text-align: center; font-size: 1.2rem; min-height: 45px;"></div>
+
+  <div style="text-align: center; margin-top: 8px;">
+    <a id="backTerminal" href="terminal.html" style="color: #6fbf8f; font-size: 0.85rem;">返回终端</a>
+  </div>
+
+  <div id="disclaimer" class="disclaimer">guided interactive simulation · preset outcomes · 不是真实CPU模拟器</div>
+</div>
+
+<script src="data.js"></script>
+<script src="i18n.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>
