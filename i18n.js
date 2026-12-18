@@ -26,7 +26,9 @@ var texts = {
     backMatch: '← 返回连线',
     backTerminal: '← 返回终端',
     nextBtn: '下一题',
-    disclaimer: 'guided interactive simulation · preset outcomes · 不是真实CPU模拟器'
+    disclaimer: 'guided interactive simulation · preset outcomes · 不是真实CPU模拟器',
+    bottomQuote: '天行健，君子以自强不息。',
+    termPlaceholder: '输入命令...'
   },
   en: {
     homeTitle: 'Welcome to the CPU Instruction Journey',
@@ -50,7 +52,9 @@ var texts = {
     backMatch: '← Back to Matching',
     backTerminal: '← Back to Terminal',
     nextBtn: 'Next',
-    disclaimer: 'guided interactive simulation · preset outcomes · not a real CPU simulator'
+    disclaimer: 'guided interactive simulation · preset outcomes · not a real CPU simulator',
+    bottomQuote: 'The heavens move with vigor; the gentleman strives without ceasing.',
+    termPlaceholder: 'type a command...'
   }
 };
 
@@ -110,6 +114,12 @@ function applyLang(lang) {
 
   e = document.getElementById('disclaimer');
   if (e) e.textContent = t.disclaimer;
+
+  e = document.getElementById('bottomQuote');
+  if (e) e.textContent = t.bottomQuote;
+
+  e = document.getElementById('terminalInput');
+  if (e) e.placeholder = t.termPlaceholder;
 }
 
 function toggleLang() {

@@ -329,3 +329,30 @@ body::before {
 .disclaimer {
   font-size: 0.65rem; color: #5c7f94; text-align: center; margin-top: 6px;
 }
+
+/* Patch 01: 上下不要太空，底部放句格言 */
+.page-wrap {
+  min-height: 78vh;
+  justify-content: center;
+}
+
+.bottom-quote {
+  text-align: center;
+  font-size: 0.82rem;
+  color: #6b8fa6;
+  margin-top: 10px;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  opacity: 0.9;
+}
+
+.bottom-quote span {
+  color: #ffd98c;
+  font-weight: 600;
+}
+
+/* 连线反馈太长时换行 */
+.match-feedback {
+  word-break: break-word;
+  line-height: 1.6;
+}

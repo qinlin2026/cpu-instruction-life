@@ -97,4 +97,3 @@ function startChat() {
 
 window.onload = startChat;
 
-var temp = 0; // 没用上，先留着
