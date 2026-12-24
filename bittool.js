@@ -86,10 +86,4 @@ function runOneCycle() {
 
 window.onload = function() {
   splitHex();
-  if (currentLang === 'en') {
-    document.getElementById('splitTitle').textContent = '🔍 32-bit hex splitter (RISC-V R-type)';
-    document.getElementById('cycleTitle').textContent = '⏱️ Cycle counter · click to run one add';
-    document.getElementById('splitBtn').textContent = 'Split';
-    document.getElementById('cycleBtn').textContent = 'Run add x1,x2,x3';
-  }
 };

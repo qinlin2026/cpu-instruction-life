@@ -19,14 +19,14 @@
   <div class="chat-area" id="chatArea" style="max-height:220px">
     <div class="msg-row">
       <div class="avatar">M</div>
-      <div class="bubble">⚡ 两条指令靠太近：add x1,x2,x3 后立刻 sub x4,x1,x5。x1 还没写回，怎么办？</div>
+      <div class="bubble" id="hazardHint">⚡ 两条指令靠太近：add x1,x2,x3 后立刻 sub x4,x1,x5。x1 还没写回，怎么办？</div>
     </div>
   </div>
 
   <div class="options-area" id="optionsArea">
-    <button class="opt-btn" onclick="hazardPick(1)">停 1 个周期等 x1</button>
-    <button class="opt-btn" onclick="hazardPick(2)">前递（forwarding）绕过</button>
-    <button class="opt-btn" onclick="hazardPick(3)">随便跑，错了再说</button>
+    <button class="opt-btn" id="hazardOpt1" onclick="hazardPick(1)">停 1 个周期等 x1</button>
+    <button class="opt-btn" id="hazardOpt2" onclick="hazardPick(2)">前递（forwarding）绕过</button>
+    <button class="opt-btn" id="hazardOpt3" onclick="hazardPick(3)">随便跑，错了再说</button>
   </div>
 
   <div class="match-feedback" id="matchFeedback" style="color:#aaccee"></div>
