@@ -33,6 +33,9 @@ function runCmd(cmd) {
   } else if (cmd === 'life') {
     if (en) out = 'Lifecycle:\n1. Fetch\n2. Decode\n3. Execute\n4. Writeback\nPC+4 each step (32-bit)';
     else out = 'CPU指令生命周期:\n1. Fetch: 从PC地址取指令\n2. Decode: 解析指令字段\n3. Execute: ALU运算\n4. Writeback: 结果写回寄存器\nPC每步+4 (32位指令)';
+  } else if (cmd === 'hazard') {
+    if (currentLang === 'en') out = 'Pipeline hazard demo: add x1,x2,x3 followed by sub x4,x1,x5 -> x1 not ready, stall 1 cycle (or forwarding).';
+    else out = '流水线冒险演示：add x1,x2,x3 后紧跟 sub x4,x1,x5 -> x1 还没好，停 1 周期（或前递）。';
   } else if (cmd === 'clear') {
     termOut.textContent = '';
     return;

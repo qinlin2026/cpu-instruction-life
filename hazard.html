@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+<title>Pipeline Hazard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrap">
+  <div class="top-bar">
+    <h1 class="big-title" style="font-size:1.3rem" id="pageTitle" data-page="hazard">流水线冒险</h1>
+    <div class="top-right">
+      <span class="tag" id="pageTag" data-page="hazard">新增彩蛋章</span>
+      <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+
+  <div class="chat-area" id="chatArea" style="max-height:220px">
+    <div class="msg-row">
+      <div class="avatar">M</div>
+      <div class="bubble">⚡ 两条指令靠太近：add x1,x2,x3 后立刻 sub x4,x1,x5。x1 还没写回，怎么办？</div>
+    </div>
+  </div>
+
+  <div class="options-area" id="optionsArea">
+    <button class="opt-btn" onclick="hazardPick(1)">停 1 个周期等 x1</button>
+    <button class="opt-btn" onclick="hazardPick(2)">前递（forwarding）绕过</button>
+    <button class="opt-btn" onclick="hazardPick(3)">随便跑，错了再说</button>
+  </div>
+
+  <div class="match-feedback" id="matchFeedback" style="color:#aaccee"></div>
+
+  <div style="text-align:center;margin-top:8px">
+    <a id="backTerminal" href="terminal.html" style="color:#6fbf8f;font-size:0.85rem">返回终端</a>
+  </div>
+  <div id="disclaimer" class="disclaimer">guided interactive simulation · preset outcomes · not a real CPU simulator</div>
+</div>
+<script src="data.js"></script>
+<script src="i18n.js"></script>
+<script src="hazard.js"></script>
+</body>
+</html>
