@@ -356,3 +356,16 @@ body::before {
   word-break: break-word;
   line-height: 1.6;
 }
+
+/* v1.2 周期阶段条 */
+.stage-chip {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: #14232e;
+  border: 1px solid #3f6e8c;
+  color: #b3d9ff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}

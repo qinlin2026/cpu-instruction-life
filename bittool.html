@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+<title>Bit Splitter & Cycle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrap">
+  <div class="top-bar">
+    <h1 class="big-title" style="font-size:1.3rem" id="pageTitle" data-page="bittool">指令拆解器 & 周期计数器</h1>
+    <div class="top-right">
+      <span class="tag" id="pageTag" data-page="bittool">v1.2 工具</span>
+      <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+
+  <div class="match-section">
+    <div class="match-title" id="splitTitle">🔍 32位十六进制拆解（RISC-V R型）</div>
+    <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;align-items:center">
+      <input type="text" id="hexIn" value="002081B3" maxlength="8" style="width:120px;background:#14232e;border:1px solid #3f6e8c;color:#eef5ff;padding:6px 10px;border-radius:6px;font-family:'Courier New',monospace">
+      <button class="continue-btn" style="margin:0" onclick="splitHex()" id="splitBtn">拆解</button>
+    </div>
+    <div class="match-feedback" id="splitOut" style="color:#b3d9ff;white-space:pre-line;margin-top:10px"></div>
+  </div>
+
+  <div class="match-section">
+    <div class="match-title" id="cycleTitle">⏱️ 周期计数器 · 点一次执行一条 add</div>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0">
+      <span class="stage-chip" id="stFetch">Fetch</span>
+      <span class="stage-chip" id="stDecode">Decode</span>
+      <span class="stage-chip" id="stExecute">Execute</span>
+      <span class="stage-chip" id="stWriteback">Writeback</span>
+    </div>
+    <div style="text-align:center">
+      <button class="continue-btn" style="margin:0" onclick="runOneCycle()" id="cycleBtn">执行 add x1,x2,x3</button>
+    </div>
+    <div class="match-feedback" id="cycleOut" style="color:#aaccee">PC = 0x1000 · 周期 0</div>
+  </div>
+
+  <div style="text-align:center;margin-top:8px">
+    <a id="backTerminal" href="terminal.html" style="color:#6fbf8f;font-size:0.85rem">返回终端</a>
+  </div>
+  <div id="disclaimer" class="disclaimer">guided interactive simulation · preset outcomes · not a real CPU simulator</div>
+</div>
+<script src="i18n.js"></script>
+<script src="bittool.js"></script>
+</body>
+</html>
